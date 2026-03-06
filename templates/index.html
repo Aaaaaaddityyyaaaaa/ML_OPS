@@ -1,0 +1,33 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <main>
+    <h1>
+
+    </h1>
+    <div>
+      <form action="/predict" method="post">
+      <label for="sep_len">Sepal Length</label><input type="text" name="sep_len">
+      <br>
+      <label for="sep_wid">Sepal Width</label><input type="text" name="sep_wid">
+      <br>
+      <label for="pet_len">Petal Length</label><input type="text" name="pet_len">
+      <br>
+      <label for="pet_wid">Petal Width</label><input type="text" name="pet_wid">
+      <br>
+      <button type="submit" >Predict</button>
+    </form>
+    </div>
+      <h2>
+        Prediction: {{ prediction }}
+      </h2>
+    <div>
+      <h1></h1>
+    </div>
+  </main>
+</body>
+</html>
